@@ -1,5 +1,5 @@
 // frontend/src/App.jsx
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { HashRouter, Routes, Route } from 'react-router-dom';
 import ScrollToTop from "./ScrollToTop.jsx";
 import Navigation from "./components/Navigation.jsx";
 import ServiceScreen from "./ServiceScreen.jsx";
@@ -29,7 +29,7 @@ function App() {
 
   return (
       <JobProvider>
-        <BrowserRouter>
+        <HashRouter>
             <ScrollToTop />
           <div className={`${themeClass} min-h-dvh`}>
           <Navigation theme={theme} />
@@ -99,7 +99,7 @@ function App() {
 
           <Footer theme={theme} />
         </div>
-      </BrowserRouter>
+      </HashRouter>
     </JobProvider>
   );
 }
