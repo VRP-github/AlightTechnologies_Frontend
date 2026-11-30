@@ -1,0 +1,9 @@
+# Netlify Redirects for React SPA
+
+# 1. Routing: Fallback all requests to index.html so React Router can handle them
+/*  /index.html  200
+
+# 2. API Proxying:
+# Uncomment and update the URL below once your production backend is deployed.
+# /career/*  https://your-backend-api.com/career/:splat  200
+# /auth/*    https://your-backend-api.com/auth/:splat    200

@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+/* Global page theme */
+html,
+body,
+#root {
+  height: 100%;
+}
+
+/* Simple global theme (no palette): */
+html {
+  background: #ffffff;
+  color: #000000;
+}
+
+html.dark {
+  background: #000000;
+  color: #ffffff;
+}
+
+body {
+  background: inherit;
+  color: inherit;
+}
+
+#root {
+  background: inherit;
+  color: inherit;
+}
+/* Floating animation for images */
+@keyframes floatY {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}
+
+.float-slow {
+  animation: floatY 3.8s ease-in-out infinite;
+  transform-style: preserve-3d;
+}
